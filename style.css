@@ -1,0 +1,24 @@
+:root {
+    --color-black-500: #000000;
+    --color-black-300: #1F1F1F;
+    --color-white-100: #FFFFFF;
+    --color-white-200: #FAFAFA;
+    --color-white-300: #B8B8B8;
+}
+.header {
+    display: flex;
+    align-items: center;
+     justify-content: space-between;
+     padding: 20px 40px;
+     background-color: var(--color-black-500);
+     color: var(--color-white-100);
+}
+.header__nav ul {
+    display: flex;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
